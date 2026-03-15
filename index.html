@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workspace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <h1 class="logo">WORKSPACE</h1>
+
+        <nav id="nav">
+            <a href="#hero">Home</a>
+            <a href="#playlists">Playlists</a>
+            <a href="#features">Features</a>
+            <a href="https://mail.google.com" target="_blank">Contact</a>
+        </nav>
+
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    </header>
+
+
+    <section class="hero" id="hero">
+
+        <h2>Welcome, SupremeLeader!</h2>
+
+        <p>
+            Your Minimal Digital Workstation
+        </p>
+
+        <button onclick="goToPlaylists()">Lanzar</button>
+
+        
+
+    </section>
+
+
+    <section id="playlists" class="playlist-section">
+
+        <h2>Supreme Fuel</h2>
+
+        <div class="playlist-row" id="videoContainer"></div>
+
+    </section>
+
+
+    <section class="features" id="features">
+
+
+        <div class="card">
+            <h3>Calendar</h3>
+            <p>Never miss important deadlines.</p>
+            <a href="https://calendar.google.com" target="_blank">
+                <button>Open</button>
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Notion</h3>
+            <p>Minimal interface for focused work.</p>
+            <a href="https://www.notion.so" target="_blank">
+                <button>Open</button>
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Spotify</h3>
+            <p>Muzick.</p>
+            <a href="https://open.spotify.com" target="_blank">
+                <button>Open</button>
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Gemini</h3>
+            <p>Smarty.</p>
+            <a href="https://gemini.google.com/?hl=en-IN" target="_blank">
+                <button>Open</button>
+            </a>
+        </div>
+
+
+
+        <div class="card">
+            <h3>Documents</h3>
+            <p>Write Smarter.</p>
+            <a href="https://docs.google.com/document/u/5/" target="_blank">
+                <button>Open</button>
+            </a>
+        </div>
+
+
+
+        <div class="card">
+            <h3>Sheets</h3>
+            <p>Organize your work efficiently.</p>
+            <a href="docs.google.com/spreadsheets/u/0/?pli=1&usp=sheets_web" target="_blank">
+                <button>Open</button>
+            </a>
+        </div>
+    </section>
+
+
+    <footer>
+        <p>© 2026 Workspace</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
