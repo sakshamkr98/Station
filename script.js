@@ -36,7 +36,11 @@ const videos = [
 
 {type:"video", id:"KzBPjjxd8xg"},
 
-{type:"video", id:"sTwmZksK8Ww"}
+{type:"video", id:"sTwmZksK8Ww"},
+
+{type:"video", id:"5adSAgdnM0U"}
+
+//5adSAgdnM0U == weekend playlist.
 
 ];
 
